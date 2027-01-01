@@ -1,10 +1,1 @@
 # cisco packet tracer 
-
-
-
-
-
-
-
-
-
